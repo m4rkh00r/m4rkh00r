@@ -1,4 +1,4 @@
-<h1 align="center">👋 Heyya! I'm Danish — A.K.A <b>m4rkh00r</b> 💥😎</h1>
+<h1 align="center">👋 Heyya! I'm Danish — A.K.A <b>m4rkh00r</b> 💥💀</h1>
 <h3 align="center">Red Team | Rust Malware Development | Binary Exploitation 🧠</h3>
 
 ---
